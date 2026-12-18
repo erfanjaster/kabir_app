@@ -1,5 +1,15 @@
 # 🗄 کابینت سازی عرفان — نرم‌افزار محاسبه‌ی قیمت تمام‌شده و صدور فاکتور کابینت
 
+> **English TL;DR** — A local, offline, **Persian (RTL)** web app for cabinet
+> workshops and shops that takes the guesswork out of pricing: real material
+> and service costs are computed from exact dimensions, then profit,
+> installation, discount and tax are applied, and a professional invoice is
+> exported (print / PDF / Excel). Python 3.10+, local SQLite database, built-in
+> web UI, screenshots in `docs/screenshots/`, step-by-step Persian tutorial in
+> `TUTORIAL.md`. MIT licence. Full docs below are in Persian.
+
+---
+
 ![نسخه](https://img.shields.io/badge/version-2.4.0-0f766e)
 ![پایتون](https://img.shields.io/badge/python-3.10%2B-blue)
 ![پروانه](https://img.shields.io/badge/license-MIT-green)
